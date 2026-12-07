@@ -1,93 +1,85 @@
 <h1 align="center">Hi, I'm Tomoya</h1>
-<h3 align="center">Full Stack Software Engineer</h3>
+<h3 align="center">Network Engineer & Full Stack Developer</h3>
 
 <p align="center">
-  I enjoy building software, websites, and apps that make life easier and more enjoyable.
+  I'm passionate about networking, software development, and home automation.
+  I enjoy building practical tools and exploring new technologies.
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=tomgly&label=Profile%20views&color=brightgreen&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/badge/Ohio-USA-blue?style=flat" alt="Ohio, USA" />
+  <img src="https://img.shields.io/badge/Kansas-USA-blue?style=flat" alt="Kansas, USA" />
   <img src="https://img.shields.io/badge/From-Japan-red?style=flat" alt="From Japan" />
   <img src="https://img.shields.io/badge/Languages-English%20%26%20Japanese-success?style=flat" alt="Languages" />
 </p>
 
-## Projects
+## About Me
 
-### LogTrace
+- Network Engineer based in Kansas, USA
+- Independent software and application developer
+- Homelab enthusiast building a 100GbE home network
+- Home Assistant and smart home automation
+- Ramen lover and auther of [TomoYummy](https://tomoyummy.com/)
 
-AI Agent Auditing Platform
+## Featured Projects
 
-Next.js • Rust • SQLite • MCP
+### [Speed Test Enhanced](https://github.com/tomgly/speed-test-enhanced)
 
-<a href="https://logtraces.com" target="_blank" rel="noopener noreferrer">Homepage</a>
+A self-hosted network speed test designed for 100 Gbps+ networks, supporting HTTP, TCP, and UDP with a web interface and native CLI.
 
-### 7Days.md
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Networking](https://img.shields.io/badge/Networking-00599C?style=flat-square)
 
-Temporary Markdown Publishing Platform
+### [MyMeter API](https://github.com/tomgly/mymeter-api)
 
-Next.js • TypeScript • Supabase
+An asynchronous Python library for discovering utility meters and retrieving historical consumption data.
 
-<a href="https://7days-md.com" target="_blank" rel="noopener noreferrer">Homepage</a>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![aiohttp](https://img.shields.io/badge/aiohttp-2C5BB4?style=flat-square&logo=aiohttp&logoColor=white)
+[![PyPI](https://img.shields.io/pypi/v/mymeter-utility?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/mymeter-utility/)
 
-### MyCarLogs
+### [Android SIM Unlock](https://github.com/tomgly/Android-SIM-Unlock)
 
-Vehicle Management Platform
+Documentation and helper scripts for a Google Pixel SIM-lock bypass method. Compatibility may vary depending on the Android version.
 
-Flutter • Dart • Firebase
+![Android](https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white)
+![ADB](https://img.shields.io/badge/ADB-333333?style=flat-square&logo=android&logoColor=white)
+![Windows Batch](https://img.shields.io/badge/Batch-4D4D4D?style=flat-square&logo=gnubash&logoColor=white)
 
 ## Technologies
 
-### General Purpose
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-</p>
-
-### Mobile
-<p> 
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
-</p>
-
-### Web
-<p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress" />
-</p>
-
-### Backend & Database
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
-</p>
-
-### Cloud & DevOps
-<p>
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-</p>
-
-### AI
-<p>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic" />
-</p>
-
-## Stats
+### Networking & Home Automation
 
 <p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tomgly&show_icons=true&hide_border=true&theme=transparent" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tomgly&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" />
+  <img src="https://skills.syvixor.com/api/icons?i=cisco" height="48" />
+  <img src="./assets/ubiquiti.svg" height="48" alt="Ubiquiti" />
+  <img src="https://skills.syvixor.com/api/icons?i=wireshark,homeassistant" height="48" />
+</p>
+
+### Programming Languages
+
+![Languages](https://skillicons.dev/icons?i=python,go,ts,js,rust,dart,swift)
+
+### Web & Mobile
+
+![Web and Mobile](https://skillicons.dev/icons?i=nextjs,react,astro,flutter,tailwind)
+
+### Infrastructure & DevOps
+
+![Infrastructure](https://skillicons.dev/icons?i=linux,docker,cloudflare,git,github)
+
+### Database & Backend
+
+![Database](https://skillicons.dev/icons?i=postgres,sqlite,supabase,firebase,fastapi)
+
+## GitHub Stats
+
+<p>
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=tomgly&show_icons=true&include_all_commits=true&hide_border=true&theme=transparent" alt="GitHub Stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=tomgly&layout=compact&langs_count=8&hide_border=true&theme=transparent" alt="Top Languages" />
 </p>
 
 <p>
-  <img src="https://streak-stats.demolab.com?user=tomgly&hide_border=true&theme=transparent" alt="GitHub Streak" />
+  <img height="170" src="https://streak-stats.demolab.com?user=tomgly&hide_border=true&theme=transparent" alt="GitHub Streak" />
 </p>
