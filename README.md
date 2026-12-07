@@ -2,7 +2,7 @@
 <h3 align="center">Network Engineer & Full Stack Developer</h3>
 
 <p align="center">
-  I'm passionate about networking, software development, and home automation.
+  I'm passionate about networking, software development, and home automation.<br>
   I enjoy building practical tools and exploring new technologies.
 </p>
 
